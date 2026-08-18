@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>NOIR — ресторан современной кухни</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a href="index.html" class="logo">NOIR</a>
+
+        <nav class="nav">
+          <a href="index.html" class="nav__link active">Главная</a>
+          <a href="menu.html" class="nav__link">Меню</a>
+          <a href="#about" class="nav__link">О нас</a>
+          <a href="#contact" class="nav__link">Контакты</a>
+        </nav>
+
+        <button class="header__button">Забронировать</button>
+
+        <button class="burger" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+
+      <section class="hero">
+        <div class="hero__image"></div>
+
+        <div class="container hero__content">
+          <p class="hero__subtitle">РЕСТОРАН СОВРЕМЕННОЙ КУХНИ</p>
+
+          <h1 class="hero__title">
+            Вкус, который<br />
+            <span>остаётся.</span>
+          </h1>
+
+          <p class="hero__text">
+            Авторская кухня, спокойная атмосфера и внимание к каждой детали.
+          </p>
+
+          <div class="hero__buttons">
+            <a href="menu.html" class="button button--light">
+              Посмотреть меню
+            </a>
+
+            <a href="#about" class="button button--outline"> О ресторане </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+
+      <section class="about section" id="about">
+        <div class="container">
+          <div class="section__top">
+            <p class="section__label">01 — О РЕСТОРАНЕ</p>
+
+            <h2 class="section__title">
+              Простота, за которой
+              <span>стоит характер.</span>
+            </h2>
+          </div>
+
+          <div class="about__grid">
+            <div class="about__image image-one"></div>
+
+            <div class="about__content">
+              <p>
+                NOIR — это место, где современная кухня встречается с
+                классическими принципами гастрономии.
+              </p>
+
+              <p>
+                Мы используем сезонные продукты, создаём собственные сочетания и
+                не перегружаем блюда лишними деталями.
+              </p>
+
+              <a href="menu.html" class="text-link"> Перейти к меню → </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SPECIAL -->
+
+      <section class="special section">
+        <div class="container">
+          <div class="section__top section__top--row">
+            <div>
+              <p class="section__label">02 — СЕГОДНЯ</p>
+
+              <h2 class="section__title">Выбор <span>шефа</span></h2>
+            </div>
+
+            <a href="menu.html" class="text-link"> Всё меню → </a>
+          </div>
+
+          <div class="food-grid">
+            <article class="food-card">
+              <div class="food-card__image food-one"></div>
+
+              <div class="food-card__info">
+                <h3>Тартар из тунца</h3>
+
+                <p>Авокадо, лайм, кунжут</p>
+
+                <span>18 €</span>
+              </div>
+            </article>
+
+            <article class="food-card">
+              <div class="food-card__image food-two"></div>
+
+              <div class="food-card__info">
+                <h3>Стейк с овощами</h3>
+
+                <p>Молодой картофель, соус демиглас</p>
+
+                <span>29 €</span>
+              </div>
+            </article>
+
+            <article class="food-card">
+              <div class="food-card__image food-three"></div>
+
+              <div class="food-card__info">
+                <h3>Шоколадный десерт</h3>
+
+                <p>Горький шоколад, карамель</p>
+
+                <span>12 €</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- RESERVATION -->
+
+      <section class="reservation">
+        <div class="container reservation__inner">
+          <div>
+            <p class="section__label">ВАШ ВЕЧЕР НАЧИНАЕТСЯ ЗДЕСЬ</p>
+
+            <h2>
+              Забронируйте<br />
+              <span>свой стол.</span>
+            </h2>
+          </div>
+
+          <button class="button button--light reservation__button">
+            Забронировать
+          </button>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+
+      <section class="contact section" id="contact">
+        <div class="container contact__grid">
+          <div>
+            <p class="section__label">03 — КОНТАКТЫ</p>
+
+            <h2 class="section__title">
+              Будем рады<br />
+              <span>вас видеть.</span>
+            </h2>
+          </div>
+
+          <div class="contact__info">
+            <div>
+              <span>Адрес</span>
+              <p>ул. Центральная, 24</p>
+            </div>
+
+            <div>
+              <span>Телефон</span>
+              <p>+996 555 123 456</p>
+            </div>
+
+            <div>
+              <span>Время работы</span>
+              <p>Пн — Вс / 12:00 — 00:00</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="logo">NOIR</div>
+
+        <p>© 2026 NOIR Restaurant</p>
+
+        <p>Crafted with taste.</p>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>

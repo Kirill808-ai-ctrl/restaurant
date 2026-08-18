@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>NOIR — Меню</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a href="index.html" class="logo">NOIR</a>
+
+        <nav class="nav">
+          <a href="index.html" class="nav__link"> Главная </a>
+
+          <a href="menu.html" class="nav__link active"> Меню </a>
+
+          <a href="index.html#about" class="nav__link"> О нас </a>
+
+          <a href="index.html#contact" class="nav__link"> Контакты </a>
+        </nav>
+
+        <button class="header__button">Забронировать</button>
+
+        <button class="burger" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- MENU HERO -->
+
+      <section class="menu-hero">
+        <div class="container">
+          <p class="section__label">NOIR / MENU</p>
+
+          <h1>Наше <span>меню.</span></h1>
+
+          <p>Простые ингредиенты. Необычные сочетания. Честный вкус.</p>
+        </div>
+      </section>
+
+      <!-- MENU -->
+
+      <section class="menu section">
+        <div class="container">
+          <div class="menu-category">
+            <div class="menu-category__title">
+              <span>01</span>
+
+              <h2>Закуски</h2>
+            </div>
+
+            <div class="menu-list">
+              <div class="menu-item">
+                <div>
+                  <h3>Тартар из тунца</h3>
+
+                  <p>Авокадо, лайм, кунжут</p>
+                </div>
+
+                <strong>18 €</strong>
+              </div>
+
+              <div class="menu-item">
+                <div>
+                  <h3>Буррата</h3>
+
+                  <p>Томаты, базилик, оливковое масло</p>
+                </div>
+
+                <strong>15 €</strong>
+              </div>
+
+              <div class="menu-item">
+                <div>
+                  <h3>Креветки</h3>
+
+                  <p>Чеснок, лимон, зелень</p>
+                </div>
+
+                <strong>17 €</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-category">
+            <div class="menu-category__title">
+              <span>02</span>
+
+              <h2>Основные блюда</h2>
+            </div>
+
+            <div class="menu-list">
+              <div class="menu-item">
+                <div>
+                  <h3>Стейк</h3>
+
+                  <p>Молодой картофель, демиглас</p>
+                </div>
+
+                <strong>29 €</strong>
+              </div>
+
+              <div class="menu-item">
+                <div>
+                  <h3>Лосось</h3>
+
+                  <p>Спаржа, лимонный соус</p>
+                </div>
+
+                <strong>24 €</strong>
+              </div>
+
+              <div class="menu-item">
+                <div>
+                  <h3>Паста с грибами</h3>
+
+                  <p>Пармезан, трюфельное масло</p>
+                </div>
+
+                <strong>19 €</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-category">
+            <div class="menu-category__title">
+              <span>03</span>
+
+              <h2>Десерты</h2>
+            </div>
+
+            <div class="menu-list">
+              <div class="menu-item">
+                <div>
+                  <h3>Шоколадный десерт</h3>
+
+                  <p>Горький шоколад, карамель</p>
+                </div>
+
+                <strong>12 €</strong>
+              </div>
+
+              <div class="menu-item">
+                <div>
+                  <h3>Чизкейк</h3>
+
+                  <p>Ваниль, ягоды</p>
+                </div>
+
+                <strong>10 €</strong>
+              </div>
+
+              <div class="menu-item">
+                <div>
+                  <h3>Лимонный тарт</h3>
+
+                  <p>Лимонный крем, меренга</p>
+                </div>
+
+                <strong>9 €</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="reservation reservation--small">
+        <div class="container reservation__inner">
+          <h2>Столик уже ждёт вас.</h2>
+
+          <button class="button button--light">Забронировать</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="logo">NOIR</div>
+
+        <p>© 2026 NOIR Restaurant</p>
+
+        <p>Crafted with taste.</p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
